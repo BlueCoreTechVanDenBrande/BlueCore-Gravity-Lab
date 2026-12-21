@@ -9,7 +9,7 @@ The first public release brings the existing BlueCore Gravity Lab application to
 - Kick-drift-kick collapse with bounded substeps and 125/250/500/750 parcel presets.
 - Embedded BlueCore logo/favicon, map, styles, scripts and all required runtime assets.
 - Scientific audit, numerical validation, compatibility results, asset credits and explicit limitations.
-- Owner-approved70-second cinematic trailer distributed separately without re-encoding. Its SHA256 is recorded in TRAILER_SHA256.txt.
+- Owner-approved70-second cinematic trailer preserved locally without re-encoding, with an optional external YouTube link. No video is hosted on GitHub. Its original-file SHA256 is recorded in TRAILER_SHA256.txt.
 
 ## Integrity and scope
 The approved trailer's visuals, timing, captions, transitions, soundtrack and branding are unchanged. Public files exclude development recordings, temporary assets, private checkpoints, backups, dependencies and machine-specific paths. No backend, API key, account or installation is required to run the laboratory.
