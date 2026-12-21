@@ -48,8 +48,8 @@ The deployed GitHub Pages application was tested directly in Chrome 134. All 45 
 
 With network access disabled after loading, field workers and planetary simulation continued successfully. A fresh copy of the downloaded published HTML also loaded and completed a distributed field calculation with network access disabled from the start.
 
-All 22 distinct public application, repository, release, documentation, screenshot and scientific-reference URLs were checked successfully. The approved original trailer is preserved locally; its SHA256 is:839fdc8d8ce7efe0366bd2a97fb9be15f3442a43a0557066d75bee0a03082ca1. The repository file tree contained only the reviewed 14-file public allowlist. No backups, private checkpoints, test recordings or development dependencies were included.
+The repository contains only the reviewed 14-file public allowlist: application, branding, screenshots, scientific documentation and an original-trailer checksum. It contains no video files, backups, private checkpoints, test recordings or development dependencies. The optional trailer hyperlink opens the BlueCore Tech YouTube upload; no trailer video is hosted on GitHub.
+
+The approved original MP4 is preserved locally, unchanged. Its SHA256 is recorded in TRAILER_SHA256.txt. Repository commits use GitHub no-reply identities. Public links and final deployment integrity are checked as part of release verification.
 
 These results cover the tested application bytes and hosting configuration. Browser/hardware limitations described above remain; no additional cross-browser certification is claimed.
-
-The trailer video is intentionally excluded from GitHub per the owner’s updated publication instruction. The optional link opens the external YouTube upload. Any earlier release-asset checks describe the superseded initial publication, not a current GitHub video asset.
