@@ -11,6 +11,6 @@ BlueCore Gravity Lab is an educational laboratory. It does not claim to model ev
 - **Orbits:** imposed circles when gravity is OFF are illustrative. Outbound flags and isolated-potential escape estimates do not establish permanent escape in an interacting system.
 - **Shape:** axis RMS ratio depends on coordinate orientation and is not a rotation-invariant sphericity measurement.
 - **Browser coverage:** Chrome on Windows was tested. Firefox, Safari, physical mobile devices and weak hardware have not been independently certified. Expensive field profiles require browser Web Workers. Clipboard/fullscreen behavior depends on browser permissions.
-- **Offline:** download index.html and open it directly. The optional trailer and external reference pages need a connection unless downloaded separately. Simply revisiting a hosted page offline is not guaranteed; no service worker cache is required.
+- **Offline:** download index.html and open it directly. External scientific-reference pages require a connection unless downloaded separately. Simply revisiting a hosted page offline is not guaranteed; no service worker cache is required.
 
 See [scientific validation](SCIENTIFIC_VALIDATION.md) for equations, tested tolerances and measured results. Failed or unexecuted tests are not counted as passes.

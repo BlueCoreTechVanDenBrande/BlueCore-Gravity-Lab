@@ -6,7 +6,7 @@
 
 An interactive scientific laboratory for exploring gravity, planetary collapse, distributed gravitational fields and ocean equilibrium. Built by **BlueCore Tech** as one self-contained HTML file.
 
-### [Run the laboratory](https://bluecoretechvandenbrande.github.io/BlueCore-Gravity-Lab/) · [Watch the approved cinematic trailer](https://www.youtube.com/watch?v=HRUlByp5msk)
+### [Run the laboratory](https://bluecoretechvandenbrande.github.io/BlueCore-Gravity-Lab/)
 
 The website opens directly into the working application. No landing page, account, installation, API key or backend.
 
@@ -65,18 +65,12 @@ Read the [scientific audit](SCIENTIFIC_VALIDATION.md), [known limitations](KNOWN
 
 ## Offline and self-hosted use
 
-Download **index.html** and open it in a browser. It contains its own JavaScript, CSS, map, logo and required assets. No build step or external runtime dependency is needed. The optional trailer and reference websites are independent of the experiments.
+Download **index.html** and open it in a browser. It contains its own JavaScript, CSS, map, logo and required assets. No build step or external runtime dependency is needed. External scientific references are provided for further reading.
 
 To self-host, serve index.html as the homepage of any static host. This repository publishes its main branch root through GitHub Pages; `.nojekyll` keeps it a plain static site.
 
-## Approved cinematic trailer
-
-The 70-second film has original music, animated titles, full-frame actual simulation footage and captions. It is separate from the laboratory and is not downloaded when the app loads. The approved original is preserved locally; its checksum is recorded in [TRAILER_SHA256.txt](TRAILER_SHA256.txt). No trailer video is hosted in this repository or on GitHub Releases. The optional link opens YouTube.
-
-The approved trailer has no spoken narration. Its visuals, timing, captions, transitions, soundtrack and branding are unchanged.
-
 ## Credits and licensing
 
-Embedded geography: **Natural Earth**, public domain. BlueCore orbital branding and cinematic score are original project artwork. See [asset credits and rights](ASSET_CREDITS.md). No additional open-source or media license is implied by public availability.
+Embedded geography: **Natural Earth**, public domain. BlueCore orbital branding is original project artwork. See [asset credits and rights](ASSET_CREDITS.md). No additional open-source or media license is implied by public availability.
 
 **Don’t take our word for it. Run the experiments yourself.**
